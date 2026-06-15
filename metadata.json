@@ -1,0 +1,6 @@
+{
+  "name": "CuscoMoov",
+  "description": "Centro de control inteligente de Cusco. Monitoreo de telemetría de tránsito, semáforos, estacionamientos y análisis de congestión urbana en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

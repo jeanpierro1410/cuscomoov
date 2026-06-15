@@ -1,0 +1,6 @@
+{
+  "permissions": [
+    {"permission": "edit", "action": "allow", "pattern": "**/*"},
+    {"permission": "write", "action": "allow", "pattern": "**/*"}
+  ]
+}
